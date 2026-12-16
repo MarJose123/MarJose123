@@ -82,11 +82,11 @@ Machine learning fundamentals, home automation, and whatever rabbit hole this we
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v3.6.0](https://github.com/MarJose123/filament-lockscreen/releases/tag/v3.6.0) in [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen)
-2. 🔒 Closed issue [#106](https://github.com/MarJose123/filament-lockscreen/issues/106) in [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen)
-3. ❗ Opened issue [#554](https://github.com/Blarc/ai-commits-intellij-plugin/issues/554) in [Blarc/ai-commits-intellij-plugin](https://github.com/Blarc/ai-commits-intellij-plugin)
-4. 🎉 Merged PR [#127](https://github.com/MarJose123/Zepeed/pull/127) in [MarJose123/Zepeed](https://github.com/MarJose123/Zepeed)
-5. 💪 Opened PR [#127](https://github.com/MarJose123/Zepeed/pull/127) in [MarJose123/Zepeed](https://github.com/MarJose123/Zepeed)
+1. ❌ Closed PR [#133](https://github.com/MarJose123/Zepeed/pull/133) in [MarJose123/Zepeed](https://github.com/MarJose123/Zepeed)
+2. ❌ Closed PR [#134](https://github.com/MarJose123/Zepeed/pull/134) in [MarJose123/Zepeed](https://github.com/MarJose123/Zepeed)
+3. ❌ Closed PR [#132](https://github.com/MarJose123/Zepeed/pull/132) in [MarJose123/Zepeed](https://github.com/MarJose123/Zepeed)
+4. 🚀 Published release [v3.6.0](https://github.com/MarJose123/filament-lockscreen/releases/tag/v3.6.0) in [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen)
+5. 🔒 Closed issue [#106](https://github.com/MarJose123/filament-lockscreen/issues/106) in [MarJose123/filament-lockscreen](https://github.com/MarJose123/filament-lockscreen)
 <!--END_SECTION:activity-->
 
 ---
