@@ -82,11 +82,11 @@ Machine learning fundamentals, home automation, and whatever rabbit hole this we
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/MarJose123/Sloth/pull/10) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
-2. 💪 Opened PR [#10](https://github.com/MarJose123/Sloth/pull/10) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
-3. 🎉 Merged PR [#9](https://github.com/MarJose123/Sloth/pull/9) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
-4. 💪 Opened PR [#9](https://github.com/MarJose123/Sloth/pull/9) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
-5. 🎉 Merged PR [#8](https://github.com/MarJose123/Sloth/pull/8) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
+1. 🎉 Merged PR [#11](https://github.com/MarJose123/Sloth/pull/11) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
+2. 💪 Opened PR [#11](https://github.com/MarJose123/Sloth/pull/11) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
+3. 🎉 Merged PR [#10](https://github.com/MarJose123/Sloth/pull/10) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
+4. 💪 Opened PR [#10](https://github.com/MarJose123/Sloth/pull/10) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
+5. 🎉 Merged PR [#9](https://github.com/MarJose123/Sloth/pull/9) in [MarJose123/Sloth](https://github.com/MarJose123/Sloth)
 <!--END_SECTION:activity-->
 
 ---
