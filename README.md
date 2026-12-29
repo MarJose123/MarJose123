@@ -82,11 +82,11 @@ Machine learning fundamentals, home automation, and whatever rabbit hole this we
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.0-beta.4](https://github.com/MarJose123/CIAM/releases/tag/v1.0.0-beta.4) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
-2. 🎉 Merged PR [#5](https://github.com/MarJose123/CIAM/pull/5) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
-3. 💪 Opened PR [#5](https://github.com/MarJose123/CIAM/pull/5) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
-4. 🎉 Merged PR [#4](https://github.com/MarJose123/CIAM/pull/4) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
-5. 💪 Opened PR [#4](https://github.com/MarJose123/CIAM/pull/4) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
+1. 🎉 Merged PR [#6](https://github.com/MarJose123/CIAM/pull/6) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
+2. 💪 Opened PR [#6](https://github.com/MarJose123/CIAM/pull/6) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
+3. 🚀 Published release [v1.0.0-beta.4](https://github.com/MarJose123/CIAM/releases/tag/v1.0.0-beta.4) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
+4. 🎉 Merged PR [#5](https://github.com/MarJose123/CIAM/pull/5) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
+5. 💪 Opened PR [#5](https://github.com/MarJose123/CIAM/pull/5) in [MarJose123/CIAM](https://github.com/MarJose123/CIAM)
 <!--END_SECTION:activity-->
 
 ---
